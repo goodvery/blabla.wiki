@@ -1,1 +1,1 @@
-<p><?xml asdasd<!--esi aaaa--> </p>
+<p><?xml asdasd<!--esi aaaa--> <esi:vars><esi:vars></p>
